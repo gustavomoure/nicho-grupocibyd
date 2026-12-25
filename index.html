@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicho de grupocibyd · informe 2026-12-25</title>
+<meta name="description" content="Análisis de nicho de Instagram de @grupocibyd: competencia, cadencia, hashtags, engagement y piezas fuertes.">
+<style>
+  :root{
+    --crema:#f5f1e7; --papel:#fffdf7; --tinta:#191814; --tinta2:#5c584e;
+    --linea:#e2dccd; --acento:#0e6a5b; --acento2:#c4532b; --noche:#15161b;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:70px}
+  body{margin:0; background:var(--crema); color:var(--tinta);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; font-size:16px;}
+  a{color:var(--acento); text-underline-offset:2px}
+  a:hover{color:var(--acento2)}
+  .hero{background:var(--noche); color:#f5f1e7; padding:44px 22px 34px;}
+  .hero-in{max-width:1080px; margin:0 auto;}
+  .eyebrow{font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:#e6a45a; font-weight:700; margin:0 0 10px}
+  .hero h1{font-size:clamp(30px,5vw,52px); line-height:1.05; margin:0 0 14px; letter-spacing:-.02em}
+  .hero p{max-width:70ch; color:#cfc9ba; margin:0 0 20px; font-size:17px}
+  .hero p b{color:#fff}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin:0}
+  .chip{border:1px solid #3a3b42; background:#1d1e25; color:#e7e1d2; border-radius:999px; padding:5px 12px; font-size:13px; white-space:nowrap}
+  .kpis{max-width:1080px; margin:-18px auto 0; padding:0 22px; display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px}
+  .kpi{background:var(--papel); border:1px solid var(--linea); border-radius:14px; padding:14px 16px; box-shadow:0 6px 18px rgba(25,24,20,.06)}
+  .kpi .k{font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--tinta2); font-weight:700}
+  .kpi .v{font-size:26px; font-weight:800; margin:4px 0 2px; letter-spacing:-.01em}
+  .kpi .v small{font-size:14px; font-weight:600; color:var(--tinta2)}
+  .kpi .d{font-size:13px; color:var(--tinta2)}
+  .kpi .d b{color:var(--acento)}
+  nav.toc{position:sticky; top:0; z-index:20; background:rgba(245,241,231,.94); backdrop-filter:blur(6px); border-bottom:1px solid var(--linea); margin-top:26px}
+  .toc-in{max-width:1080px; margin:0 auto; padding:8px 18px; display:flex; gap:4px; overflow-x:auto; scrollbar-width:none}
+  .toc-in::-webkit-scrollbar{display:none}
+  .toc a{color:var(--tinta2); text-decoration:none; font-size:13px; font-weight:600; padding:6px 10px; border-radius:8px; white-space:nowrap}
+  .toc a:hover{background:#e9e3d4; color:var(--tinta)}
+  main{max-width:1080px; margin:0 auto; padding:8px 22px 60px}
+  .sec{background:var(--papel); border:1px solid var(--linea); border-radius:16px; padding:22px 24px; margin:18px 0; box-shadow:0 2px 10px rgba(25,24,20,.04)}
+  .sec h2{font-size:clamp(21px,3vw,28px); margin:0 0 14px; letter-spacing:-.01em; line-height:1.15}
+  .sec h3{font-size:18px; margin:22px 0 6px; padding-top:14px; border-top:1px dashed var(--linea)}
+  .sec h3:first-of-type{border-top:0; padding-top:0; margin-top:8px}
+  .sec p{margin:10px 0}
+  .sec ul,.sec ol{margin:10px 0; padding-left:22px}
+  .sec li{margin:5px 0}
+  .tabla-wrap{overflow-x:auto; margin:12px 0 6px; border:1px solid var(--linea); border-radius:12px; background:#fff}
+  table{border-collapse:collapse; width:100%; font-size:14px; min-width:560px}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--linea); vertical-align:top}
+  th{background:#f0ebde; font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--tinta2); white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  tbody tr:nth-child(even){background:#faf7ee}
+  td{font-variant-numeric:tabular-nums}
+  code{background:#efe9da; border-radius:5px; padding:1px 5px; font-size:.92em}
+  blockquote{margin:14px 0 4px; padding:10px 14px; border-left:3px solid var(--acento2); background:#fbf3e8; border-radius:0 10px 10px 0; font-size:15px}
+  hr{border:0; border-top:1px solid var(--linea); margin:20px 0}
+  ol.piezas li{margin:10px 0}
+  ol.piezas a{font-weight:700; white-space:nowrap}
+  .descargas{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px}
+  .btn{display:inline-block; background:var(--noche); color:#f5f1e7; text-decoration:none; font-weight:700; font-size:14px; padding:9px 14px; border-radius:10px}
+  .btn:hover{background:var(--acento); color:#fff}
+  .btn.alt{background:#fff; color:var(--tinta); border:1px solid var(--linea)}
+  .btn.alt:hover{background:#efe9da; color:var(--tinta)}
+  footer{max-width:1080px; margin:0 auto; padding:6px 22px 46px; color:var(--tinta2); font-size:13px}
+  @media (max-width:640px){
+    .hero{padding:32px 16px 26px}
+    .kpis{padding:0 16px; margin-top:-14px}
+    main{padding:6px 14px 40px}
+    .sec{padding:18px 16px; border-radius:14px}
+    table{min-width:520px; font-size:13px}
+    th,td{padding:8px 9px}
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <p class="eyebrow">Análisis de nicho · Instagram · Grupo CIBYD</p>
+    <h1>Nicho de grupocibyd · informe 2026-12-25</h1>
+    <p>Leído el 2026-12-25 a las 16:32 (hora de Venezuela): 11 cuentas y 132 publicaciones recientes (las últimas de cada grilla). Las cifras son una foto del día y cambian solas; lo que Instagram no muestra va «sin dato».</p>
+    <p class="chips">
+      <span class="chip">11 cuentas</span>
+      <span class="chip">132 publicaciones leídas</span>
+      <span class="chip">Lectura: 25 de diciembre de 2026</span>
+    </p>
+  </div>
+</header>
+
+<div class="kpis" aria-label="Cifras clave de @grupocibyd frente al nicho">
+  <div class="kpi"><div class="k">Posts por semana</div><div class="v">2,6 <small>vs 1,2 del nicho</small></div><div class="d"><b>+117 %</b> sobre la mediana del nicho</div></div>
+  <div class="kpi"><div class="k">Palabras por caption</div><div class="v">30,5 <small>vs 50,8</small></div><div class="d">Captions más cortas que el nicho</div></div>
+  <div class="kpi"><div class="k">Hashtags por post</div><div class="v">5 <small>vs 4,5</small></div><div class="d">En línea con el nicho</div></div>
+  <div class="kpi"><div class="k">Likes / seguidores</div><div class="v">16,67 % <small>vs 0,54 %</small></div><div class="d"><b>Muy por encima</b> · base de 24 seguidores</div></div>
+  <div class="kpi"><div class="k">Formato</div><div class="v">92 % reels <small>vs 47 %</small></div><div class="d">El nicho todavía usa más carrusel</div></div>
+</div>
+
+<nav class="toc" aria-label="Secciones del informe">
+  <div class="toc-in"><a href="#vistazo">De un vistazo</a><a href="#cuentas">Qué suben y cuándo</a><a href="#hashtags">Hashtags del nicho</a><a href="#palabras">Palabras por post</a><a href="#engagement">Engagement</a><a href="#piezas">Las piezas más fuertes de cada cuenta</a><a href="#cibyd">Dónde está @grupocibyd</a><a href="#plan">Qué haría con esto</a><a href="#descargar">Descargar</a></div>
+</nav>
+
+<main>
+<section id="vistazo" class="sec">
+  <h2>De un vistazo</h2>
+  <div class="tabla-wrap"><table><thead><tr><th style="text-align:left">Cuenta</th><th style="text-align:left">Plaza</th><th style="text-align:right">Seguidores</th><th style="text-align:right">Posts/sem</th><th style="text-align:right">Reels</th><th style="text-align:right">Palabras (med.)</th><th style="text-align:right">#tags (med.)</th><th style="text-align:right">Likes/seg.</th></tr></thead><tbody><tr><td style="text-align:left"><a href="https://www.instagram.com/3dprint_ideas_/" target="_blank" rel="noopener">@3dprint_ideas_</a> · referencia</td><td style="text-align:left">Global</td><td style="text-align:right">95.400</td><td style="text-align:right">6</td><td style="text-align:right">100 %</td><td style="text-align:right">59</td><td style="text-align:right">5</td><td style="text-align:right">0,3 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/ingenio_3d_print.ve/" target="_blank" rel="noopener">@ingenio_3d_print.ve</a></td><td style="text-align:left">Venezuela</td><td style="text-align:right">17.300</td><td style="text-align:right">3,8</td><td style="text-align:right">100 %</td><td style="text-align:right">4</td><td style="text-align:right">5</td><td style="text-align:right">0,73 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/ideasgit/" target="_blank" rel="noopener">@ideasgit</a></td><td style="text-align:left">Venezuela</td><td style="text-align:right">16.100</td><td style="text-align:right">0,6</td><td style="text-align:right">83 %</td><td style="text-align:right">62</td><td style="text-align:right">3,5</td><td style="text-align:right">0,26 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/cromolab3d/" target="_blank" rel="noopener">@cromolab3d</a></td><td style="text-align:left">Maracaibo</td><td style="text-align:right">15.400</td><td style="text-align:right">1,1</td><td style="text-align:right">42 %</td><td style="text-align:right">65,5</td><td style="text-align:right">5</td><td style="text-align:right">0,2 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/holutech3d/" target="_blank" rel="noopener">@holutech3d</a></td><td style="text-align:left">Venezuela</td><td style="text-align:right">7.143</td><td style="text-align:right">0,8</td><td style="text-align:right">42 %</td><td style="text-align:right">19,5</td><td style="text-align:right">0</td><td style="text-align:right">0,21 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/wiporastudio3d_/" target="_blank" rel="noopener">@wiporastudio3d_</a></td><td style="text-align:left">Caracas</td><td style="text-align:right">5.501</td><td style="text-align:right">1,9</td><td style="text-align:right">8 %</td><td style="text-align:right">37,5</td><td style="text-align:right">0</td><td style="text-align:right">13,87 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/printarq3d/" target="_blank" rel="noopener">@printarq3d</a></td><td style="text-align:left">Venezuela</td><td style="text-align:right">4.549</td><td style="text-align:right">1,3</td><td style="text-align:right">42 %</td><td style="text-align:right">56</td><td style="text-align:right">4</td><td style="text-align:right">1,64 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/3dtechve/" target="_blank" rel="noopener">@3dtechve</a></td><td style="text-align:left">Caracas (Sartenejas)</td><td style="text-align:right">3.612</td><td style="text-align:right">0,3</td><td style="text-align:right">8 %</td><td style="text-align:right">111,5</td><td style="text-align:right">8,5</td><td style="text-align:right">0,35 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/arvo.vzla/" target="_blank" rel="noopener">@arvo.vzla</a></td><td style="text-align:left">San Diego, Carabobo</td><td style="text-align:right">1.912</td><td style="text-align:right">0,4</td><td style="text-align:right">33 %</td><td style="text-align:right">45,5</td><td style="text-align:right">5</td><td style="text-align:right">1,41 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/themugiclub/" target="_blank" rel="noopener">@themugiclub</a> · referencia</td><td style="text-align:left">Mexicali, Mexico</td><td style="text-align:right">1.872</td><td style="text-align:right">1,7</td><td style="text-align:right">8 %</td><td style="text-align:right">13</td><td style="text-align:right">0</td><td style="text-align:right">2,59 %</td></tr><tr><td style="text-align:left"><a href="https://www.instagram.com/grupocibyd/" target="_blank" rel="noopener">@grupocibyd</a> · cliente</td><td style="text-align:left">Caracas</td><td style="text-align:right">24</td><td style="text-align:right">2,6</td><td style="text-align:right">92 %</td><td style="text-align:right">30,5</td><td style="text-align:right">5</td><td style="text-align:right">16,67 %</td></tr></tbody></table></div>
+<p>Nicho sin la cuenta propia: 10 cuentas y 120 publicaciones leídas.</p>
+</section>
+<section id="cuentas" class="sec">
+  <h2>Qué suben y cuándo</h2>
+  <h3>@3dprint_ideas_ — Global · referencia</h3>
+<ul><li><strong>Ficha:</strong> 95.400 seguidores · 56 publicaciones · sigue a 46.</li><li><strong>Bio:</strong> 💡 Small prints. Big life upgrades. 👇 3D files · Original designs · Model reviews 3dprintideas.gumroad.com</li><li><strong>Leído:</strong> 2026-12-25 · 5 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts en 14 días → 6 por semana.</li><li><strong>Formato:</strong> 12 reels (100 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (2), martes (2), miércoles (2). Franja con más posts: noche (18-23) (12).</li></ul>
+<h3>@ingenio_3d_print.ve — Venezuela</h3>
+<ul><li><strong>Ficha:</strong> 17.300 seguidores · 100 publicaciones · sigue a 52.</li><li><strong>Bio:</strong> 🖨️ Impresión 3D de alta calidad 📍Caracas - Venezuela 🪪Tienda Online 🔧 Prototipado rápido 📦 Envíos en la ciudad wa.me/+58</li><li><strong>Leído:</strong> 2026-12-25 · 15 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts en 22 días → 3,8 por semana.</li><li><strong>Formato:</strong> 12 reels (100 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (1), martes (2), miércoles (4). Franja con más posts: mañana (06-11) (5).</li></ul>
+<h3>@ideasgit — Venezuela</h3>
+<ul><li><strong>Ficha:</strong> 16.100 seguidores · 75 publicaciones · sigue a 327.</li><li><strong>Bio:</strong> Emprendedor(a) | Grupo | Innovador | Tecnológico | 💡Empresa de Impresión 3D +8 años materializando tus Ideas Imprime tus</li><li><strong>Leído:</strong> 2026-12-25 · 21 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts leídos, 10 de los últimos 120 días → 0,6 por semana (los fijados viejos no cuentan).</li><li><strong>Formato:</strong> 10 reels (83 %), 2 carruseles (17 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (1), martes (2), miércoles (1). Franja con más posts: tarde (12-17) (6).</li></ul>
+<h3>@cromolab3d — Maracaibo</h3>
+<ul><li><strong>Ficha:</strong> 15.400 seguidores · 153 publicaciones · sigue a 53.</li><li><strong>Bio:</strong> 🚀 Convertimos tus 💡 en 3D 🎨 Personalizados•Regalos•Empresas•Eventos 🧩 Desde 1 pieza hasta grandes cantidades 📍 Mcbo| 🚚..</li><li><strong>Leído:</strong> 2026-12-25 · 24 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts en 74 días → 1,1 por semana.</li><li><strong>Formato:</strong> 5 reels (42 %), 7 carruseles (58 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (3), martes (1), miércoles (4). Franja con más posts: tarde (12-17) (5).</li></ul>
+<h3>@holutech3d — Venezuela</h3>
+<ul><li><strong>Ficha:</strong> 7.143 seguidores · 287 publicaciones · sigue a 196.</li><li><strong>Bio:</strong> • Impresión 3D⁣ 🖥️ • Productos Personalizados⁣📝 ¿Lo quieres? ¡Lo fabricamos para ti! ⁣ ⤵️ Contáctanos: eshops.mercadolib</li><li><strong>Leído:</strong> 2026-12-25 · 0 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts en 109 días → 0,8 por semana.</li><li><strong>Formato:</strong> 5 reels (42 %), 4 carruseles (33 %), 3 fotos (25 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (3), martes (1), miércoles (1). Franja con más posts: tarde (12-17) (11).</li></ul>
+<h3>@wiporastudio3d_ — Caracas</h3>
+<ul><li><strong>Ficha:</strong> 5.501 seguidores · 20 publicaciones · sigue a 1.930.</li><li><strong>Bio:</strong> Producto/servicio Caracas📍 Envíos a toda Venezuela🇻🇪 Coméntanos tu idea y la hacemos realidad👇🏻 wa.me/584161245082 wipor</li><li><strong>Leído:</strong> 2026-12-25 · 0 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts en 44 días → 1,9 por semana.</li><li><strong>Formato:</strong> 1 reels (8 %), 11 carruseles (92 %).</li><li><strong>Calendario:</strong> días con más posts: martes (2), miércoles (2), jueves (2). Franja con más posts: noche (18-23) (8).</li></ul>
+<h3>@printarq3d — Venezuela</h3>
+<ul><li><strong>Ficha:</strong> 4.549 seguidores · 259 publicaciones · sigue a 723.</li><li><strong>Bio:</strong> 🇻🇪 Empresa líder en Impresión 3D 🏛️ Tienda física 📍Caracas 🏗️ Maquetas y piezas personalizadas 📩 Pedidos y... más wa.me/</li><li><strong>Leído:</strong> 2026-12-25 · 20 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts leídos, 10 de los últimos 120 días → 1,3 por semana (los fijados viejos no cuentan).</li><li><strong>Formato:</strong> 5 reels (42 %), 7 carruseles (58 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (6), martes (1), jueves (3). Franja con más posts: noche (18-23) (12).</li></ul>
+<h3>@3dtechve — Caracas (Sartenejas)</h3>
+<ul><li><strong>Ficha:</strong> 3.612 seguidores · 81 publicaciones · sigue a 1.262.</li><li><strong>Bio:</strong> Fabricante de plásticos Servicio de impresión 3D que impulsa tu negocio Amplia gama de materiales, modelado, escaneo y a</li><li><strong>Leído:</strong> 2026-12-25 · 61 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts leídos, 2 de los últimos 120 días → 0,3 por semana (los fijados viejos no cuentan).</li><li><strong>Formato:</strong> 1 reels (8 %), 3 carruseles (25 %), 8 fotos (67 %).</li><li><strong>Calendario:</strong> días con más posts: martes (1), miércoles (3), jueves (6). Franja con más posts: noche (18-23) (5).</li></ul>
+<h3>@arvo.vzla — San Diego, Carabobo</h3>
+<ul><li><strong>Ficha:</strong> 1.912 seguidores · 23 publicaciones · sigue a 28.</li><li><strong>Bio:</strong> Creador(a) digital Modelos hechos para impresionar✨ Impresiones 3D Carabobo | Venezuela📍 Pedidos por DM San diego, San D</li><li><strong>Leído:</strong> 2026-12-25 · 39 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts leídos, 6 de los últimos 120 días → 0,4 por semana (los fijados viejos no cuentan).</li><li><strong>Formato:</strong> 4 reels (33 %), 5 carruseles (42 %), 3 fotos (25 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (1), martes (2), miércoles (1). Franja con más posts: tarde (12-17) (7).</li></ul>
+<h3>@themugiclub — Mexicali, Mexico · referencia</h3>
+<ul><li><strong>Ficha:</strong> 1.872 seguidores · 16 publicaciones · sigue a 350.</li><li><strong>Bio:</strong> Encuéntranos en @miranda.colectivo ⭐️</li><li><strong>Leído:</strong> 2026-12-25 · 9 hashtags distintos en la muestra.</li><li><strong>Menciones en caption:</strong> mediana 0,5 (rango 0–1).</li><li><strong>Cadencia:</strong> 12 posts en 49 días → 1,7 por semana.</li><li><strong>Formato:</strong> 1 reels (8 %), 3 carruseles (25 %), 8 fotos (67 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (3), martes (2), jueves (3). Franja con más posts: tarde (12-17) (7).</li></ul>
+<h3>@grupocibyd — Caracas · cliente</h3>
+<ul><li><strong>Ficha:</strong> 24 seguidores · 33 publicaciones · sigue a 9.</li><li><strong>Bio:</strong> Repuestos que no consigues y piezas que no existen. Medimos, modelamos y probamos el ajuste.</li><li><strong>Leído:</strong> 2026-12-25 · 28 hashtags distintos en la muestra.</li><li><strong>Cadencia:</strong> 12 posts en 32 días → 2,6 por semana.</li><li><strong>Formato:</strong> 11 reels (92 %), 1 carruseles (8 %).</li><li><strong>Calendario:</strong> días con más posts: lunes (2), martes (2), miércoles (2). Franja con más posts: tarde (12-17) (7).</li></ul>
+</section>
+<section id="hashtags" class="sec">
+  <h2>Hashtags del nicho</h2>
+  <div class="tabla-wrap"><table><thead><tr><th style="text-align:left">Hashtag</th><th style="text-align:right">Posts</th><th style="text-align:right">Cuentas</th></tr></thead><tbody><tr><td style="text-align:left">#impresion3d</td><td style="text-align:right">42</td><td style="text-align:right">7</td></tr><tr><td style="text-align:left">#3dprinting</td><td style="text-align:right">28</td><td style="text-align:right">5</td></tr><tr><td style="text-align:left">#impresión3d</td><td style="text-align:right">12</td><td style="text-align:right">2</td></tr><tr><td style="text-align:left">#cromolab3d</td><td style="text-align:right">12</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#3dprintideas</td><td style="text-align:right">11</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#gadgets</td><td style="text-align:right">11</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#ideas</td><td style="text-align:right">11</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#tools</td><td style="text-align:right">11</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#3dtech</td><td style="text-align:right">10</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#caracasvenezuela</td><td style="text-align:right">9</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#arquitectura</td><td style="text-align:right">8</td><td style="text-align:right">2</td></tr><tr><td style="text-align:left">#hechoenvenezuela</td><td style="text-align:right">8</td><td style="text-align:right">2</td></tr><tr><td style="text-align:left">#venezuela</td><td style="text-align:right">7</td><td style="text-align:right">2</td></tr><tr><td style="text-align:left">#imprimetusideas</td><td style="text-align:right">7</td><td style="text-align:right">1</td></tr><tr><td style="text-align:left">#parati</td><td style="text-align:right">7</td><td style="text-align:right">1</td></tr></tbody></table></div>
+<p>Mediana del nicho: 4,5 hashtags por post. En total 171 hashtags distintos en 10 cuentas.</p>
+<blockquote>Regla de la casa al publicar: máximo 5 hashtags, elegidos de esta tabla.</blockquote>
+</section>
+<section id="palabras" class="sec">
+  <h2>Palabras por post</h2>
+  <p>Palabras del caption sin hashtags, menciones ni enlaces.</p>
+<div class="tabla-wrap"><table><thead><tr><th style="text-align:left">Cuenta</th><th style="text-align:right">Palabras (mediana)</th><th style="text-align:left">Rango</th></tr></thead><tbody><tr><td style="text-align:left">@3dprint_ideas_</td><td style="text-align:right">59</td><td style="text-align:left">53–121</td></tr><tr><td style="text-align:left">@ingenio_3d_print.ve</td><td style="text-align:right">4</td><td style="text-align:left">3–16</td></tr><tr><td style="text-align:left">@ideasgit</td><td style="text-align:right">62</td><td style="text-align:left">24–204</td></tr><tr><td style="text-align:left">@cromolab3d</td><td style="text-align:right">65,5</td><td style="text-align:left">34–85</td></tr><tr><td style="text-align:left">@holutech3d</td><td style="text-align:right">19,5</td><td style="text-align:left">13–77</td></tr><tr><td style="text-align:left">@wiporastudio3d_</td><td style="text-align:right">37,5</td><td style="text-align:left">18–55</td></tr><tr><td style="text-align:left">@printarq3d</td><td style="text-align:right">56</td><td style="text-align:left">11–132</td></tr><tr><td style="text-align:left">@3dtechve</td><td style="text-align:right">111,5</td><td style="text-align:left">85–154</td></tr><tr><td style="text-align:left">@arvo.vzla</td><td style="text-align:right">45,5</td><td style="text-align:left">14–133</td></tr><tr><td style="text-align:left">@themugiclub</td><td style="text-align:right">13</td><td style="text-align:left">3–55</td></tr><tr><td style="text-align:left">@grupocibyd</td><td style="text-align:right">30,5</td><td style="text-align:left">16–64</td></tr></tbody></table></div>
+</section>
+<section id="engagement" class="sec">
+  <h2>Engagement</h2>
+  <div class="tabla-wrap"><table><thead><tr><th style="text-align:left">Cuenta</th><th style="text-align:right">Likes/seguidores</th><th style="text-align:right">Likes/vistas</th><th style="text-align:right">Comentarios (med.)</th><th style="text-align:left">Lectura</th></tr></thead><tbody><tr><td style="text-align:left">@3dprint_ideas_</td><td style="text-align:right">0,3 %</td><td style="text-align:right">0,39 %</td><td style="text-align:right">27,5</td><td style="text-align:left">frío (0,39 %)</td></tr><tr><td style="text-align:left">@ingenio_3d_print.ve</td><td style="text-align:right">0,73 %</td><td style="text-align:right">1,68 %</td><td style="text-align:right">11</td><td style="text-align:left">normal (1,68 %)</td></tr><tr><td style="text-align:left">@ideasgit</td><td style="text-align:right">0,26 %</td><td style="text-align:right">1,72 %</td><td style="text-align:right">6,5</td><td style="text-align:left">normal (1,72 %)</td></tr><tr><td style="text-align:left">@cromolab3d</td><td style="text-align:right">0,2 %</td><td style="text-align:right">1,86 %</td><td style="text-align:right">2</td><td style="text-align:left">normal (1,86 %)</td></tr><tr><td style="text-align:left">@holutech3d</td><td style="text-align:right">0,21 %</td><td style="text-align:right">2,54 %</td><td style="text-align:right">0</td><td style="text-align:left">conversa (2,54 %)</td></tr><tr><td style="text-align:left">@wiporastudio3d_</td><td style="text-align:right">13,87 %</td><td style="text-align:right">sin dato</td><td style="text-align:right">1,5</td><td style="text-align:left">sin dato</td></tr><tr><td style="text-align:left">@printarq3d</td><td style="text-align:right">1,64 %</td><td style="text-align:right">2,04 %</td><td style="text-align:right">0,5</td><td style="text-align:left">conversa (2,04 %)</td></tr><tr><td style="text-align:left">@3dtechve</td><td style="text-align:right">0,35 %</td><td style="text-align:right">1,31 %</td><td style="text-align:right">6</td><td style="text-align:left">normal (1,31 %)</td></tr><tr><td style="text-align:left">@arvo.vzla</td><td style="text-align:right">1,41 %</td><td style="text-align:right">2,03 %</td><td style="text-align:right">3</td><td style="text-align:left">conversa (2,03 %)</td></tr><tr><td style="text-align:left">@themugiclub</td><td style="text-align:right">2,59 %</td><td style="text-align:right">sin dato</td><td style="text-align:right">2,5</td><td style="text-align:left">sin dato</td></tr><tr><td style="text-align:left">@grupocibyd</td><td style="text-align:right">16,67 %</td><td style="text-align:right">1,69 %</td><td style="text-align:right">0</td><td style="text-align:left">normal (1,69 %)</td></tr></tbody></table></div>
+<p>Umbrales del radar: menos de 0,8 % de likes por vista es alcance frío; 2 % o más es una pieza que además conversa.</p>
+</section>
+<section id="piezas" class="sec">
+  <h2>Las piezas más fuertes de cada cuenta</h2>
+  <h3>@3dprint_ideas_</h3>
+<ol class="piezas"><li>«Comment ”STL“ for the 3D print file» — 2026-12-09 · reel · 3.531 likes · 609.644 vistas · #3dprintideas #3dprinting #gadgets #tools #ideas → <a href="https://www.instagram.com/reel/DgvtYdjx_1p/" target="_blank" rel="noopener">ver</a></li><li>«Comment ”STL“ for the 3D print files» — 2026-12-19 · reel · 1.786 likes · 339.507 vistas → <a href="https://www.instagram.com/reel/DhJdWEIR5Dy/" target="_blank" rel="noopener">ver</a></li><li>«Comment ”STL“ for the 3D print file» — 2026-12-16 · reel · 984 likes · 253.663 vistas · #3dprintideas #3dprinting #gadgets #tools #ideas → <a href="https://www.instagram.com/reel/DhBvADaRg7W/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@ingenio_3d_print.ve</h3>
+<ol class="piezas"><li>«!Que impresoras elegir y consejos¡ #Bambulab #impresoras3d #3dprinting #impresion3d #parat…» — 2026-12-07 · reel · 1.695 likes · 43.810 vistas · #Bambulab #impresoras3d #3dprinting #impresion3d #parati → <a href="https://www.instagram.com/reel/DgqOFhhP_no/" target="_blank" rel="noopener">ver</a></li><li>«Máscara de Venom #Venom #spiderman #marvel #3dprinting #snapmaker» — 2026-12-09 · reel · 439 likes · 21.249 vistas · #Venom #spiderman #marvel #3dprinting #snapmaker → <a href="https://www.instagram.com/reel/DgwOs0qNd_E/" target="_blank" rel="noopener">ver</a></li><li>«Secas tu filamento? #3dprinting #impresion3d #caracasvenezuela #parati #viral» — 2026-12-22 · reel · 292 likes · 10.115 vistas · #3dprinting #impresion3d #caracasvenezuela #parati #viral → <a href="https://www.instagram.com/reel/DhPBUIGt_NK/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@ideasgit</h3>
+<ol class="piezas"><li>«¡Hola a todos! 🍻✨ ¡Presentamos nuestros increíbles llaveros de gavetas de cerveza con dest…» — 2025-05-15 · reel · 26.162 likes · 568.957 vistas · #Llaveros #HechoEnVenezuela → <a href="https://www.instagram.com/reel/DJsZ9n6uwve/" target="_blank" rel="noopener">ver</a></li><li>«🍻✨ Nuestros increíbles llaveros de cerveza con destapador de las marcas más populares: Zul…» — 2025-06-26 · reel · 19.450 likes · 575.255 vistas · #Llaveros #HechoEnVenezuela → <a href="https://www.instagram.com/reel/DLYLkH9SyCC/" target="_blank" rel="noopener">ver</a></li><li>«Eleva el merchandising de tu negocio con algo realmente útil. En @ideasgit creamos llavero…» — 2026-01-19 · reel · 143 likes · 11.125 vistas · #impresion3d #llaveros3d #ideasgit #HechoEnVenezuela #uñas → <a href="https://www.instagram.com/reel/DTtPYx0Emph/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@cromolab3d</h3>
+<ol class="piezas"><li>«¿Ya tienes tu calendario de Adviento? 👀 En Cromolab 3D tenemos distintos modelos impresos …» — 2026-10-19 · reel · 111 likes · 5.957 vistas · #Cromolab3D #CalendarioDeAdviento #Navidad2026 #DecoraciónNavideña #Impresión3D → <a href="https://www.instagram.com/reel/Der591vN6M5/" target="_blank" rel="noopener">ver</a></li><li>«¿No sabes qué regalar esta Navidad? 👀🎁» — 2026-12-23 · carrusel · 101 likes · #Cromolab3D #Impresion3D #RegalosPersonalizados #RegalosNavideños → <a href="https://www.instagram.com/p/DhTXnmqHtPe/" target="_blank" rel="noopener">ver</a></li><li>«Nuestros nacimientos impresos en 3D combinan un diseño minimalista y elegante con el verda…» — 2026-12-04 · carrusel · 62 likes · #Cromolab3D #Navidad2026 #NacimientoNavideño #Impresión3D #DecoraciónNavideña → <a href="https://www.instagram.com/p/DgjBoEADdtg/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@holutech3d</h3>
+<ol class="piezas"><li>«¡Tipos de filamentos en Holutech!🙌» — 2026-07-28 · reel · 71 likes · 1.682 vistas → <a href="https://www.instagram.com/reel/DbWCGxijwJI/" target="_blank" rel="noopener">ver</a></li><li>«Nuestros corazones están con nuestros hermanos de La Guaira🙌🏻» — 2026-07-09 · reel · 71 likes · 1.856 vistas → <a href="https://www.instagram.com/reel/Dak7HuyRAxu/" target="_blank" rel="noopener">ver</a></li><li>«¡Lo que no sabías sobre imprimir en Venezuela!🇻🇪» — 2026-08-17 · reel · 40 likes · 1.629 vistas → <a href="https://www.instagram.com/reel/DcJbWMqR7kw/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@wiporastudio3d_</h3>
+<ol class="piezas"><li>«Oficialmente le damos la bienvenida a la temporada navideña 2026 en nuestro estudio🤩✨🎄» — 2026-11-08 · carrusel · 763 likes → <a href="https://www.instagram.com/p/DffsyxXoGaf/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@printarq3d</h3>
+<ol class="piezas"><li>«¡IMPRIME TUS PROYECTOS ARQUITECTÓNICOS EN EL CORAZÓN DE CARACAS!🏙️✨» — 2025-12-18 · reel · 2.407 likes · 96.323 vistas → <a href="https://www.instagram.com/reel/DSbIZ6TEfEv/" target="_blank" rel="noopener">ver</a></li><li>«Una tesis excelente merece una entrega impecable 🤌🏻✨» — 2026-11-02 · carrusel · 247 likes · #NoHacemosLaTarea #ImprimeTusIdeas #Impresion3D #ArquitecturaUCV #TesisArquitectura → <a href="https://www.instagram.com/p/DfQgKbPn9lc/" target="_blank" rel="noopener">ver</a></li><li>«En Print Arq3D, damos vida a tus ideas con la magia de la impresión 3D. Desde prototipos ú…» — 2024-11-18 · reel · 154 likes · 18.140 vistas · #impresión3d #imprimetusideas #Maquetas #prototipo #arquitectura #diseñografico #diseñodeinteriores #diseñoindustrial → <a href="https://www.instagram.com/reel/DCiEHBjxaZk/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@3dtechve</h3>
+<ol class="piezas"><li>«La improvisación no tiene lugar en la osteosíntesis. Por eso, en el I Curso de Principios …» — 2026-03-26 · reel · 21 likes · 1.599 vistas · #3DTech #TraumaFacial #CirugiaMaxilofacial #Osteosintesis #PlanificacionQuirurgica #Quirofano #MedicinaDePrecision #VenezuelaMedica #CursoOsteosíntesis #SVCPREM #CirugíaPlástica #educaciónmédica → <a href="https://www.instagram.com/reel/DWWotd7DqpU/" target="_blank" rel="noopener">ver</a></li><li>«Prepárate con tiempo para el Mundial ⚽ Comenta "FIFA" y te ayudamos a cotizar tus trofeos.» — 2026-03-11 · foto · 20 likes · #3DTech #Impresion3D #TrofeosPersonalizados #MarketingB2B #EventosCaracas #Decoracion #HechoEnVenezuela #FIFAWorldCup #WorldCup2026 #Mundial2026 #CopaDelMundo → <a href="https://www.instagram.com/p/DVwpqvUDXe7/" target="_blank" rel="noopener">ver</a></li><li>«Tus pacientes merecen explicaciones claras y una comprensión profunda de su diagnóstico. M…» — 2026-05-14 · foto · 19 likes → <a href="https://www.instagram.com/p/DYUYvn3tEYo/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@arvo.vzla</h3>
+<ol class="piezas"><li>«✨ SANTOS EN MINIATURA AL MAYOR Y SEMIMAYOR» — 2026-08-20 · reel · 177 likes · 9.644 vistas · #impresion3d #santos #venezuela #bisuteria → <a href="https://www.instagram.com/reel/DcRQ0_HxyBC/" target="_blank" rel="noopener">ver</a></li><li>«​¡Hola! Bienvenidos a Arvo💚💙» — 2026-01-14 · foto · 41 likes · #impresion3d #creative #3dprintingservices #3dprinting → <a href="https://www.instagram.com/p/DTf60vODnJa/" target="_blank" rel="noopener">ver</a></li><li>«En Arvo nos encanta que cada entrega sea especial. Desde el diseño hasta el empaque, todo …» — 2026-01-18 · foto · 36 likes · #creative #Impresion3D #3DPrinting #FigurasColeccionables #ArtToy #AcabadoPremium #DecoracionHome #3DArtist #pompompurin → <a href="https://www.instagram.com/p/DTqJU1ADgka/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@themugiclub</h3>
+<ol class="piezas"><li>«Nuevos clickers de conchita disponibles en @miranda.colectivo ⭐️» — 2026-12-05 · foto · 59 likes → <a href="https://www.instagram.com/p/DglS872hQje/" target="_blank" rel="noopener">ver</a></li><li>«Última oportunidad para pedir sus marcos de foto para el arbolito 🎄🫵🏼🙂‍↕️» — 2026-12-08 · carrusel · 38 likes → <a href="https://www.instagram.com/p/Dgszm_MoNY_/" target="_blank" rel="noopener">ver</a></li></ol>
+<h3>@grupocibyd</h3>
+<ol class="piezas"><li>«Agenda llena, pausas pocas… pero cuando trabajas por sueños que tú mismo elegiste, hasta e…» — 2026-12-25 · reel · 10 likes · 393 vistas · #GrupoCibyid #Sueños #Esfuerzo #Emprendimiento → <a href="https://www.instagram.com/reel/DhYaEurKk8H/" target="_blank" rel="noopener">ver</a></li><li>«¿Tienes una idea que no encuentras hecha? En CIBYD la diseñamos y la imprimimos.» — 2026-11-23 · carrusel · 8 likes · #Impresión3D #Impresión3DVenezuela #BambuLab #Trofeos3D #MerchCorporativo #Repuestos #Prototipos #Maquetas #HechoEnVenezuela #CIBYD → <a href="https://www.instagram.com/p/DgGggyBkWQy/" target="_blank" rel="noopener">ver</a></li><li>«Las ideas no se quedan en la cabeza: se imprimen.» — 2026-12-19 · reel · 6 likes · 1.234 vistas · #Impresión3D #Caracas #Diseño3D #HechoEnVenezuela #CIBYD → <a href="https://www.instagram.com/reel/DhI5DOUx8x_/" target="_blank" rel="noopener">ver</a></li></ol>
+</section>
+<section id="cibyd" class="sec">
+  <h2>Dónde está @grupocibyd</h2>
+  <div class="tabla-wrap"><table><thead><tr><th style="text-align:left">Métrica</th><th style="text-align:right">Tú</th><th style="text-align:right">Nicho (mediana)</th></tr></thead><tbody><tr><td style="text-align:left">Posts por semana</td><td style="text-align:right">2,6</td><td style="text-align:right">1,2</td></tr><tr><td style="text-align:left">Palabras por caption</td><td style="text-align:right">30,5</td><td style="text-align:right">50,8</td></tr><tr><td style="text-align:left">Hashtags por post</td><td style="text-align:right">5</td><td style="text-align:right">4,5</td></tr><tr><td style="text-align:left">% de reels</td><td style="text-align:right">92 %</td><td style="text-align:right">47 %</td></tr><tr><td style="text-align:left">Likes/seguidores</td><td style="text-align:right">16,67 %</td><td style="text-align:right">0,54 %</td></tr></tbody></table></div>
+</section>
+<section id="plan" class="sec">
+  <h2>Qué haría con esto</h2>
+  <ul><li><strong>Cadencia.</strong> Publicas por encima del nicho (2,6 contra 1,2): sostén la calidad antes que el volumen.</li><li><strong>Caption.</strong> Tus captions van cortas (30 palabras contra 51 del nicho): un gancho y una línea de apoyo suman lectura sin hablar de precio.</li><li><strong>Hashtags que ya circulan.</strong> Usa 3-5 de la tabla de arriba (el más usado: #impresion3d): los del nicho traen la búsqueda, no los genéricos.</li></ul>
+<hr>
+<p>Generado por <code>nicho</code> · datos crudos en <code>datos\</code> · histórico en <code>metricas.csv</code>.</p>
+</section>
+
+<section id="descargar" class="sec">
+  <h2>Descargar y seguir el histórico</h2>
+  <p>Todo el informe es estático y se puede compartir con este mismo enlace. Si quieres el archivo para trabajar o el histórico de métricas día a día:</p>
+  <div class="descargas">
+    <a class="btn" href="informe.md">Informe en Markdown</a>
+    <a class="btn alt" href="metricas.csv">Histórico metricas.csv</a>
+    <a class="btn alt" href="https://github.com/gustavomoure/nicho-grupocibyd">Ver el repositorio</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  Hecho con datos públicos de Instagram leídos el 25-12-2026 · lo que Instagram no muestra va «sin dato».
+</footer>
+</body>
+</html>
